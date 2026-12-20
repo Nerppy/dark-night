@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="990" height="336" viewBox="0 0 990 336" font-family="JetBrains Mono, DejaVu Sans Mono, monospace">
-<rect width="990" height="336" rx="14" fill="#070b1a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="438" viewBox="0 0 990 438" font-family="JetBrains Mono, DejaVu Sans Mono, monospace">
+<rect width="990" height="438" rx="14" fill="#070b1a"/>
 <rect x="20" y="20" width="150" height="92" rx="8" fill="#101525"/>
 <text x="32" y="78" font-size="15" fill="#eaeff7">base</text>
 <text x="32" y="98" font-size="13" fill="#eaeff7" opacity="0.8">#101525</text>
@@ -24,34 +24,52 @@
 <rect x="180" y="122" width="150" height="92" rx="8" fill="#91bce6"/>
 <text x="192" y="180" font-size="15" fill="#101525">sky</text>
 <text x="192" y="200" font-size="13" fill="#101525" opacity="0.8">#91bce6</text>
-<rect x="340" y="122" width="150" height="92" rx="8" fill="#9fc9d7"/>
+<rect x="340" y="122" width="150" height="92" rx="8" fill="#80c5c9"/>
 <text x="352" y="180" font-size="15" fill="#101525">cyan</text>
-<text x="352" y="200" font-size="13" fill="#101525" opacity="0.8">#9fc9d7</text>
-<rect x="500" y="122" width="150" height="92" rx="8" fill="#b1a5d9"/>
-<text x="512" y="180" font-size="15" fill="#101525">violet</text>
-<text x="512" y="200" font-size="13" fill="#101525" opacity="0.8">#b1a5d9</text>
-<rect x="660" y="122" width="150" height="92" rx="8" fill="#c99cb0"/>
-<text x="672" y="180" font-size="15" fill="#101525">mauve</text>
-<text x="672" y="200" font-size="13" fill="#101525" opacity="0.8">#c99cb0</text>
-<rect x="820" y="122" width="150" height="92" rx="8" fill="#90b5a0"/>
-<text x="832" y="180" font-size="15" fill="#101525">green</text>
-<text x="832" y="200" font-size="13" fill="#101525" opacity="0.8">#90b5a0</text>
-<rect x="20" y="224" width="150" height="92" rx="8" fill="#dbae80"/>
-<text x="32" y="282" font-size="15" fill="#101525">amber</text>
-<text x="32" y="302" font-size="13" fill="#101525" opacity="0.8">#dbae80</text>
-<rect x="180" y="224" width="150" height="92" rx="8" fill="#c4746e"/>
-<text x="192" y="282" font-size="15" fill="#101525">red</text>
-<text x="192" y="302" font-size="13" fill="#101525" opacity="0.8">#c4746e</text>
-<rect x="340" y="224" width="150" height="92" rx="8" fill="#e46876"/>
-<text x="352" y="282" font-size="15" fill="#101525">rose</text>
-<text x="352" y="302" font-size="13" fill="#101525" opacity="0.8">#e46876</text>
-<rect x="500" y="224" width="150" height="92" rx="8" fill="#b0998a"/>
-<text x="512" y="282" font-size="15" fill="#101525">ash brown</text>
-<text x="512" y="302" font-size="13" fill="#101525" opacity="0.8">#b0998a</text>
-<rect x="660" y="224" width="150" height="92" rx="8" fill="#d6bd7e"/>
-<text x="672" y="282" font-size="15" fill="#101525">gold</text>
-<text x="672" y="302" font-size="13" fill="#101525" opacity="0.8">#d6bd7e</text>
-<rect x="820" y="224" width="150" height="92" rx="8" fill="#314968"/>
-<text x="832" y="282" font-size="15" fill="#eaeff7">selection</text>
-<text x="832" y="302" font-size="13" fill="#eaeff7" opacity="0.8">#314968</text>
+<text x="352" y="200" font-size="13" fill="#101525" opacity="0.8">#80c5c9</text>
+<rect x="500" y="122" width="150" height="92" rx="8" fill="#65d2d4"/>
+<text x="512" y="180" font-size="15" fill="#101525">gem</text>
+<text x="512" y="200" font-size="13" fill="#101525" opacity="0.8">#65d2d4</text>
+<rect x="660" y="122" width="150" height="92" rx="8" fill="#b4e0ef"/>
+<text x="672" y="180" font-size="15" fill="#101525">ice</text>
+<text x="672" y="200" font-size="13" fill="#101525" opacity="0.8">#b4e0ef</text>
+<rect x="820" y="122" width="150" height="92" rx="8" fill="#b1a5d9"/>
+<text x="832" y="180" font-size="15" fill="#101525">violet</text>
+<text x="832" y="200" font-size="13" fill="#101525" opacity="0.8">#b1a5d9</text>
+<rect x="20" y="224" width="150" height="92" rx="8" fill="#c99cb0"/>
+<text x="32" y="282" font-size="15" fill="#101525">mauve</text>
+<text x="32" y="302" font-size="13" fill="#101525" opacity="0.8">#c99cb0</text>
+<rect x="180" y="224" width="150" height="92" rx="8" fill="#90b5a0"/>
+<text x="192" y="282" font-size="15" fill="#101525">green</text>
+<text x="192" y="302" font-size="13" fill="#101525" opacity="0.8">#90b5a0</text>
+<rect x="340" y="224" width="150" height="92" rx="8" fill="#dbae80"/>
+<text x="352" y="282" font-size="15" fill="#101525">amber</text>
+<text x="352" y="302" font-size="13" fill="#101525" opacity="0.8">#dbae80</text>
+<rect x="500" y="224" width="150" height="92" rx="8" fill="#d89678"/>
+<text x="512" y="282" font-size="15" fill="#101525">embers</text>
+<text x="512" y="302" font-size="13" fill="#101525" opacity="0.8">#d89678</text>
+<rect x="660" y="224" width="150" height="92" rx="8" fill="#c4746e"/>
+<text x="672" y="282" font-size="15" fill="#101525">red</text>
+<text x="672" y="302" font-size="13" fill="#101525" opacity="0.8">#c4746e</text>
+<rect x="820" y="224" width="150" height="92" rx="8" fill="#e46876"/>
+<text x="832" y="282" font-size="15" fill="#101525">rose</text>
+<text x="832" y="302" font-size="13" fill="#101525" opacity="0.8">#e46876</text>
+<rect x="20" y="326" width="150" height="92" rx="8" fill="#ab8b70"/>
+<text x="32" y="384" font-size="15" fill="#101525">leather</text>
+<text x="32" y="404" font-size="13" fill="#101525" opacity="0.8">#ab8b70</text>
+<rect x="180" y="326" width="150" height="92" rx="8" fill="#69543a"/>
+<text x="192" y="384" font-size="15" fill="#eaeff7">bronze</text>
+<text x="192" y="404" font-size="13" fill="#eaeff7" opacity="0.8">#69543a</text>
+<rect x="340" y="326" width="150" height="92" rx="8" fill="#473322"/>
+<text x="352" y="384" font-size="15" fill="#eaeff7">dark leather</text>
+<text x="352" y="404" font-size="13" fill="#eaeff7" opacity="0.8">#473322</text>
+<rect x="500" y="326" width="150" height="92" rx="8" fill="#d6bd7e"/>
+<text x="512" y="384" font-size="15" fill="#101525">gold</text>
+<text x="512" y="404" font-size="13" fill="#101525" opacity="0.8">#d6bd7e</text>
+<rect x="660" y="326" width="150" height="92" rx="8" fill="#314968"/>
+<text x="672" y="384" font-size="15" fill="#eaeff7">selection</text>
+<text x="672" y="404" font-size="13" fill="#eaeff7" opacity="0.8">#314968</text>
+<rect x="820" y="326" width="150" height="92" rx="8" fill="#233651"/>
+<text x="832" y="384" font-size="15" fill="#eaeff7">message</text>
+<text x="832" y="404" font-size="13" fill="#eaeff7" opacity="0.8">#233651</text>
 </svg>

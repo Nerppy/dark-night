@@ -1,6 +1,6 @@
 # Dark Night
 
-A dark navy-and-ash theme inspired by the night scenes of Elden Ring Nightreign. The background is navy, text is ash with moon-white highlights, and blue is the lead accent. Warm colours appear only in small spots: red for errors, amber, and a gold cursor.
+A dark navy-and-ash theme inspired by the night scenes of Elden Ring Nightreign. The background is navy, text is ash with moon-white highlights, and blue is the lead accent. Warm colours appear only in small spots: red for errors, amber and embers, leather browns, and a gold cursor. Strings are a quiet turquoise; the bright cyan is the brighter turquoise of a gemstone.
 
 Most of what you see is navy, grey and white. Accents are kept to a few percent of the screen.
 

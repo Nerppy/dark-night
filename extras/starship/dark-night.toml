@@ -175,18 +175,18 @@ green   = "#a6cbb6"  # bright.green
 yellow  = "#eec192"  # bright.yellow (override)
 blue    = "#85a2c0"  # accent.blue
 magenta = "#c99cb0"  # accent.magenta
-cyan    = "#9fc9d7"  # accent.cyan
+cyan    = "#80c5c9"  # accent.cyan
 white   = "#b7b4af"  # fg.sub
 
 # Extended palette (Catppuccin-compatible names)
 rosewater = "#eec192"  # bright.yellow
-flamingo  = "#c3ac9c"  # bright.orange
+flamingo  = "#f4a485"  # bright.orange
 pink      = "#c99cb0"  # accent.magenta
 mauve     = "#b1a5d9"  # accent.violet
 maroon    = "#c4746e"  # accent.red
 peach     = "#d39471"  # override (apricot)
-teal      = "#9fc9d7"  # accent.cyan
-sky       = "#b4e0ef"  # bright.cyan
+teal      = "#80c5c9"  # accent.cyan
+sky       = "#65d2d4"  # bright.cyan
 sapphire  = "#85a2c0"  # accent.blue
 lavender  = "#b1a5d9"  # accent.violet
 

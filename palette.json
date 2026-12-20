@@ -4,7 +4,7 @@
   "source": {
     "type": "image",
     "ref": "Elden Ring: Duchess (base), Ranni + castles (inspiration)",
-    "likes": "one moonlit family: navy field, ash text with moon-white highlights, blue as the lead accent in several lightnesses, everything else desaturated toward the field; red the one hot point; rose-mauve from Nightreign figures (magenta), lilac types"
+    "likes": "one moonlit family: navy field, ash text with moon-white highlights, blue as the lead accent in several lightnesses, everything else desaturated toward the field; red the one hot point; rose-mauve from Nightreign figures (magenta), lilac types; warm points from the weapon refs: old-gold cursor, embers orange, leather and bronze browns (extra.*); turquoise of the gems as bright cyan, ice for numbers"
   },
   "dark": {
     "bg": {
@@ -26,22 +26,22 @@
     "accent": {
       "red": "#c4746e",
       "blue": "#85a2c0",
-      "cyan": "#9fc9d7",
+      "cyan": "#80c5c9",
       "violet": "#b1a5d9",
       "magenta": "#c99cb0",
       "green": "#90b5a0",
       "yellow": "#dbae80",
-      "orange": "#b0998a"
+      "orange": "#d89678"
     },
     "bright": {
       "red": "#e46876",
       "blue": "#91bce6",
-      "cyan": "#b4e0ef",
+      "cyan": "#65d2d4",
       "violet": "#c1b4ec",
       "magenta": "#ddaec2",
       "green": "#a6cbb6",
       "yellow": "#eec192",
-      "orange": "#c3ac9c"
+      "orange": "#f4a485"
     },
     "ui": {
       "selection": "#314968",
@@ -79,11 +79,19 @@
       "background": "bg.base",
       "cursor_text": "bg.base",
       "selection_bg": "ui.selection"
+    },
+    "extra": {
+      "brown": "#ab8b70",
+      "brown_bright": "#c5a488",
+      "ice": "#b4e0ef",
+      "warm": "#473322",
+      "warm_mid": "#69543a"
     }
   },
   "overrides": {
     "noctalia": {
-      "base": "Dark Night"
+      "base": "Dark Night",
+      "tertiary": "extra.brown"
     },
     "starship": {
       "peach": "#d39471",

@@ -4,9 +4,9 @@
   "dark": {
     "primary": "#91bce6",
     "on_primary": "#101525",
-    "secondary": "#9fc9d7",
+    "secondary": "#80c5c9",
     "on_secondary": "#101525",
-    "tertiary": "#b1a5d9",
+    "tertiary": "#ab8b70",
     "on_tertiary": "#101525",
     "error": "#c4746e",
     "on_error": "#101525",
@@ -26,7 +26,7 @@
         "yellow": "#dbae80",
         "blue": "#85a2c0",
         "magenta": "#c99cb0",
-        "cyan": "#9fc9d7",
+        "cyan": "#80c5c9",
         "white": "#b7b4af"
       },
       "bright": {
@@ -36,7 +36,7 @@
         "yellow": "#eec192",
         "blue": "#91bce6",
         "magenta": "#ddaec2",
-        "cyan": "#b4e0ef",
+        "cyan": "#65d2d4",
         "white": "#eaeff7"
       },
       "foreground": "#d4d0ca",
