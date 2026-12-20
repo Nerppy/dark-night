@@ -1,0 +1,24 @@
+# Dark Night - dark
+# install: ~/.config/ghostty/themes/dark-night   then set   theme = dark-night
+palette = 0=#070b1a
+palette = 1=#c4746e
+palette = 2=#90b5a0
+palette = 3=#dbae80
+palette = 4=#85a2c0
+palette = 5=#c99cb0
+palette = 6=#9fc9d7
+palette = 7=#b7b4af
+palette = 8=#858d9a
+palette = 9=#e46876
+palette = 10=#a6cbb6
+palette = 11=#eec192
+palette = 12=#91bce6
+palette = 13=#ddaec2
+palette = 14=#b4e0ef
+palette = 15=#eaeff7
+background = #101525
+foreground = #d4d0ca
+cursor-color = #d6bd7e
+cursor-text = #101525
+selection-background = #314968
+selection-foreground = #eaeff7

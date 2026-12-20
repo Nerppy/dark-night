@@ -1,0 +1,100 @@
+{
+  "name": "Dark Night",
+  "slug": "dark-night",
+  "source": {
+    "type": "image",
+    "ref": "Elden Ring: Duchess (base), Ranni + castles (inspiration)",
+    "likes": "one moonlit family: navy field, ash text with moon-white highlights, blue as the lead accent in several lightnesses, everything else desaturated toward the field; red the one hot point; rose-mauve from Nightreign figures (magenta), lilac types"
+  },
+  "dark": {
+    "bg": {
+      "base": "#101525",
+      "crust": "#070b1a",
+      "mantle": "#0b1020",
+      "raised": "#151a2b",
+      "surface": "#202637",
+      "overlay": "#303749",
+      "border": "#565d71"
+    },
+    "fg": {
+      "text": "#d4d0ca",
+      "bright": "#eaeff7",
+      "sub": "#b7b4af",
+      "muted": "#858d9a",
+      "dim": "#6d7584"
+    },
+    "accent": {
+      "red": "#c4746e",
+      "blue": "#85a2c0",
+      "cyan": "#9fc9d7",
+      "violet": "#b1a5d9",
+      "magenta": "#c99cb0",
+      "green": "#90b5a0",
+      "yellow": "#dbae80",
+      "orange": "#b0998a"
+    },
+    "bright": {
+      "red": "#e46876",
+      "blue": "#91bce6",
+      "cyan": "#b4e0ef",
+      "violet": "#c1b4ec",
+      "magenta": "#ddaec2",
+      "green": "#a6cbb6",
+      "yellow": "#eec192",
+      "orange": "#c3ac9c"
+    },
+    "ui": {
+      "selection": "#314968",
+      "msg_out": "#233651",
+      "primary": "bright.blue",
+      "secondary": "cyan",
+      "tertiary": "violet",
+      "error": "red",
+      "msg_out_accent": "bright.blue"
+    },
+    "terminal": {
+      "bright": {
+        "white": "fg.bright",
+        "black": "fg.muted",
+        "red": "bright.red",
+        "green": "bright.green",
+        "yellow": "bright.yellow",
+        "blue": "bright.blue",
+        "magenta": "bright.magenta",
+        "cyan": "bright.cyan"
+      },
+      "cursor": "#d6bd7e",
+      "selection_fg": "fg.bright",
+      "normal": {
+        "black": "bg.crust",
+        "red": "accent.red",
+        "green": "accent.green",
+        "yellow": "accent.yellow",
+        "blue": "accent.blue",
+        "magenta": "accent.magenta",
+        "cyan": "accent.cyan",
+        "white": "fg.sub"
+      },
+      "foreground": "fg.text",
+      "background": "bg.base",
+      "cursor_text": "bg.base",
+      "selection_bg": "ui.selection"
+    }
+  },
+  "overrides": {
+    "noctalia": {
+      "base": "Dark Night"
+    },
+    "starship": {
+      "peach": "#d39471",
+      "yellow": "bright.yellow"
+    },
+    "telegram-android": {
+      "chats_unreadCounterMuted": "fg.dim",
+      "chats_message": "fg.muted"
+    },
+    "telegram-desktop": {
+      "dialogsTextFg": "fg.muted"
+    }
+  }
+}
