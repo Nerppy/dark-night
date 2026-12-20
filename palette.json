@@ -91,7 +91,9 @@
   "overrides": {
     "noctalia": {
       "base": "Dark Night",
-      "tertiary": "extra.brown"
+      "tertiary": "extra.brown",
+      "hover": "extra.warm_mid",
+      "on_hover": "fg.bright"
     },
     "starship": {
       "peach": "#d39471",

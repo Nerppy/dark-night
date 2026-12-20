@@ -16,8 +16,8 @@
     "on_surface_variant": "#b7b4af",
     "outline_variant": "#565d71",
     "shadow": "#070b1a",
-    "hover": "#303749",
-    "on_hover": "#d4d0ca",
+    "hover": "#69543a",
+    "on_hover": "#eaeff7",
     "terminal": {
       "normal": {
         "black": "#070b1a",
