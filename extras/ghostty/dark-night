@@ -22,3 +22,9 @@ cursor-color = #d6bd7e
 cursor-text = #101525
 selection-background = #314968
 selection-foreground = #eaeff7
+
+# search: matches on dark leather, current match on sky (same as Neovim)
+search-background = #473322
+search-foreground = #eaeff7
+search-selected-background = #91bce6
+search-selected-foreground = #101525
