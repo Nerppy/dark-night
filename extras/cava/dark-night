@@ -1,0 +1,8 @@
+# Dark Night for cava (themes-sync). Gradient from the bottom of the window to the top:
+# short bars stay navy and dim blue, only the peaks reach moon-white.
+[color]
+gradient = 1
+gradient_color_1 = '#314968'
+gradient_color_2 = '#85a2c0'
+gradient_color_3 = '#91bce6'
+gradient_color_4 = '#eaeff7'

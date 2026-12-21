@@ -20,6 +20,8 @@ Most of what you see is navy, grey and white. Accents are kept to a few percent 
 | Ghostty | `extras/ghostty/dark-night` |
 | Starship | `extras/starship/dark-night.toml` |
 | Noctalia shell v5 | `extras/noctalia/Dark_Night.json` |
+| btop | `extras/btop/dark-night.theme` |
+| cava | `extras/cava/dark-night` |
 | Telegram Desktop | `extras/telegram-desktop/dark-night.tdesktop-theme` |
 | Telegram Android | `extras/telegram-android/dark-night.attheme` |
 | Umbriel (optional) | `extras/umbriel/nightreign.glsl` |
@@ -55,6 +57,8 @@ LazyVim:
 
 Without a plugin manager, clone the repository into `~/.local/share/nvim/site/pack/themes/start/dark-night` and run `:colorscheme dark-night`. Setting `vim.g.dark_night_transparent = true` before `:colorscheme` also turns transparency on.
 
+A lualine theme is included and is picked up by `theme = "auto"`.
+
 Covers Treesitter captures, LSP semantic tokens, diagnostics, diff, completion and floating windows. Needs `termguicolors`.
 
 ## Ghostty
@@ -88,6 +92,23 @@ In `~/.config/noctalia/config.toml`:
 source = "custom"
 custom_palette = "Dark_Night"
 ```
+
+## btop
+
+```sh
+cp extras/btop/dark-night.theme ~/.config/btop/themes/
+```
+
+Then set `color_theme = "dark-night"` in `~/.config/btop/btop.conf`. Meters go from grey to blue to amber, and the empty part of a meter stays dark. If Noctalia's Btop template is on, turn it off: it replaces the theme with its own.
+
+## cava
+
+```sh
+mkdir -p ~/.config/cava/themes
+cp extras/cava/dark-night ~/.config/cava/themes/
+```
+
+Then set `theme = 'dark-night'` in the `[color]` section of `~/.config/cava/config` and reload cava (`pkill -USR1 -x cava`). Bars go from navy to dim blue, and only the peaks reach moon-white. If Noctalia's Cava template is on, turn it off.
 
 ## Telegram
 
